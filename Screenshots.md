@@ -1,6 +1,12 @@
 ## 2048
 ![2048](https://github.com/yorimoi/programming/blob/master/ScreenShot/2048.png)  
 
+## BrainF*ck
+![bf](https://github.com/yorimoi/programming/blob/master/ScreenShot/bf.png)  
+
+## Calculator
+![calc](https://github.com/yorimoi/programming/blob/master/ScreenShot/calc.png)  
+
 ## Dragon Quest
 ![dq](https://github.com/yorimoi/programming/blob/master/ScreenShot/dq.png)  
 

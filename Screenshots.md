@@ -1,63 +1,63 @@
 ## 2048
-![2048](https://github.com/kumavale/programming/blob/master/ScreenShot/2048.png)  
+[![2048](https://github.com/kumavale/programming/blob/master/ScreenShot/2048.png)](https://github.com/kumavale/programming/tree/master/2048/)  
 
 ## BrainF*ck
-![bf](https://github.com/kumavale/programming/blob/master/ScreenShot/bf.png)  
+[![bf](https://github.com/kumavale/programming/blob/master/ScreenShot/bf.png)](https://github.com/kumavale/programming/tree/master/BF/)  
 
 ## Calculator
-![calc](https://github.com/kumavale/programming/blob/master/ScreenShot/calc.png)  
+[![calc](https://github.com/kumavale/programming/blob/master/ScreenShot/calc.png)](https://github.com/kumavale/programming/tree/master/calculator/)  
 
 ## Dragon Quest
-![dq](https://github.com/kumavale/programming/blob/master/ScreenShot/dq.png)  
+[![dq](https://github.com/kumavale/programming/blob/master/ScreenShot/dq.png)](https://github.com/kumavale/programming/tree/master/Dragon_Quest/)  
 
 ## Mine Sweeper
-![ms](https://github.com/kumavale/programming/blob/master/ScreenShot/ms.png)  
+[![ms](https://github.com/kumavale/programming/blob/master/ScreenShot/ms.png)](https://github.com/kumavale/programming/tree/master/MineSweeper/)  
 
 ## Puyo Puyo
-![puyo](https://github.com/kumavale/programming/blob/master/ScreenShot/puyo.png)  
+[![puyo](https://github.com/kumavale/programming/blob/master/ScreenShot/puyo.png)](https://github.com/kumavale/programming/tree/master/PuyoPuyo/)  
 
 ## Sokoban (warehouse keeper)
-![soko](https://github.com/kumavale/programming/blob/master/ScreenShot/soko.png)  
+[![soko](https://github.com/kumavale/programming/blob/master/ScreenShot/soko.png)](https://github.com/kumavale/programming/tree/master/Sokoban/)  
 
 ## Life Game
-![lg](https://github.com/kumavale/programming/blob/master/ScreenShot/lg.png)  
+[![lg](https://github.com/kumavale/programming/blob/master/ScreenShot/lg.png)](https://github.com/kumavale/programming/tree/master/lifegame/)  
 
 ## Mario cli
-![mario](https://github.com/kumavale/programming/blob/master/ScreenShot/mario.png)  
+[![mario](https://github.com/kumavale/programming/blob/master/ScreenShot/mario.png)](https://github.com/kumavale/programming/tree/master/mario_cli)  
 
 ## Maze
-![maze](https://github.com/kumavale/programming/blob/master/ScreenShot/maze.png)  
+[![maze](https://github.com/kumavale/programming/blob/master/ScreenShot/maze.png)](https://github.com/kumavale/programming/tree/master/maze)  
 
 ## Picross
-![picross](https://github.com/kumavale/programming/blob/master/ScreenShot/picross.png)  
+[![picross](https://github.com/kumavale/programming/blob/master/ScreenShot/picross.png)](https://github.com/kumavale/programming/tree/master/picross/)  
 
 ## Reversi
-![rev](https://github.com/kumavale/programming/blob/master/ScreenShot/rev.png)  
+[![rev](https://github.com/kumavale/programming/blob/master/ScreenShot/rev.png)](https://github.com/kumavale/programming/tree/master/reversi/)  
 
 ## SnakeGame
-![snake](https://github.com/kumavale/programming/blob/master/ScreenShot/snake.gif)  
+[![snake](https://github.com/kumavale/programming/blob/master/ScreenShot/snake.gif)](https://github.com/kumavale/programming/tree/master/snake_game/)  
 
 ## Sorting algorithm
 ### Bubble sort  
-![bubble](https://github.com/kumavale/programming/blob/master/ScreenShot/bubble.gif)  
+[![bubble](https://github.com/kumavale/programming/blob/master/ScreenShot/bubble.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Comb sort
-![comb](https://github.com/kumavale/programming/blob/master/ScreenShot/comb.gif)  
+[![comb](https://github.com/kumavale/programming/blob/master/ScreenShot/comb.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Gnome sort
-![gnome](https://github.com/kumavale/programming/blob/master/ScreenShot/gnome.gif)  
+[![gnome](https://github.com/kumavale/programming/blob/master/ScreenShot/gnome.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Insertion sort
-![insertion](https://github.com/kumavale/programming/blob/master/ScreenShot/insertion.gif)  
+[![insertion](https://github.com/kumavale/programming/blob/master/ScreenShot/insertion.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Quick sort
-![quick](https://github.com/kumavale/programming/blob/master/ScreenShot/quick.gif)  
+[![quick](https://github.com/kumavale/programming/blob/master/ScreenShot/quick.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Selection sort
-![selection](https://github.com/kumavale/programming/blob/master/ScreenShot/selection.gif)  
+[![selection](https://github.com/kumavale/programming/blob/master/ScreenShot/selection.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 ### Shaker sort
-![shaker](https://github.com/kumavale/programming/blob/master/ScreenShot/shaker.gif)  
+[![shaker](https://github.com/kumavale/programming/blob/master/ScreenShot/shaker.gif)](https://github.com/kumavale/programming/tree/master/sort_algorithm/)  
 
 ## Tetris
 ### tetris10.c
-![tetris10](https://github.com/kumavale/programming/blob/master/ScreenShot/tetris10.png)  
+[![tetris10](https://github.com/kumavale/programming/blob/master/ScreenShot/tetris10.png)](https://github.com/kumavale/programming/tree/master/tetris/)  
 ### tetrisGA.c
-![tetrisGA](https://github.com/kumavale/programming/blob/master/ScreenShot/tetrisGA.gif) 
+[![tetrisGA](https://github.com/kumavale/programming/blob/master/ScreenShot/tetrisGA.gif)](https://github.com/kumavale/programming/tree/master/tetris/) 
 
 ## Timberman 
-![timberman](https://github.com/kumavale/programming/blob/master/ScreenShot/timberman.png)  
+[![timberman](https://github.com/kumavale/programming/blob/master/ScreenShot/timberman.png)](https://github.com/kumavale/programming/tree/master/timberman/)  

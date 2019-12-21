@@ -34,6 +34,9 @@
 ## Reversi
 ![rev](https://github.com/kumavale/programming/blob/master/ScreenShot/rev.png)  
 
+## SnakeGame
+![snake](https://github.com/kumavale/programming/blob/master/ScreenShot/snake.gif)  
+
 ## Sorting algorithm
 ### Bubble sort  
 ![bubble](https://github.com/kumavale/programming/blob/master/ScreenShot/bubble.gif)  
@@ -54,4 +57,7 @@
 ### tetris10.c
 ![tetris10](https://github.com/kumavale/programming/blob/master/ScreenShot/tetris10.png)  
 ### tetrisGA.c
-![tetrisGA](https://github.com/kumavale/programming/blob/master/ScreenShot/tetrisGA.gif)  
+![tetrisGA](https://github.com/kumavale/programming/blob/master/ScreenShot/tetrisGA.gif) 
+
+## Timberman 
+![timberman](https://github.com/kumavale/programming/blob/master/ScreenShot/timberman.png)  

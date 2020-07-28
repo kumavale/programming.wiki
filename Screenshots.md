@@ -67,6 +67,8 @@
 [![tetris10](https://github.com/kumavale/programming/blob/master/ScreenShot/tetris10.png)](https://github.com/kumavale/programming/tree/master/tetris/)  
 ### tetrisGA.c
 [![tetrisGA](https://github.com/kumavale/programming/blob/master/ScreenShot/tetrisGA.gif)](https://github.com/kumavale/programming/tree/master/tetris/) 
+### rust_tetris2
+[![rust_tetris2](https://github.com/kumavale/programming/blob/master/ScreenShot/rust_tetris2.png)](https://github.com/kumavale/programming/tree/master/tetris/rust_tetris2/) 
 
 ## Timberman 
 [![timberman](https://github.com/kumavale/programming/blob/master/ScreenShot/timberman.png)](https://github.com/kumavale/programming/tree/master/timberman/)  
